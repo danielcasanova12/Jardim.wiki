@@ -1,4 +1,4 @@
-# Bem-Vindo ao Wiki do Projeto JardimTech!
+
 
 Seja muito bem-vindo à página do Projeto JardimTech em nosso wiki! Estamos entusiasmados por tê-lo aqui e esperamos que você encontre todas as informações necessárias para compreender e explorar este projeto emocionante, que une a paixão pela jardinagem com a tecnologia de maneira inovadora.
 
